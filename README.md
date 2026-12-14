@@ -61,7 +61,7 @@ cd TUR_WEBSITE
 ### 2️⃣ Bağımlılıkları yükle
 
 ```bash
-npm install
+npm ci
 ```
 
 ---
@@ -74,6 +74,8 @@ Gerçek `.env` dosyası **repo’ya eklenmez**.
 ```bash
 cp .env.example .env
 ```
+
+PowerShell kullanıyorsanız `Copy-Item .env.example .env` komutunu çalıştırın. Ardından `.env` içindeki ayarları doldurun.
 
 ### `.env` Örneği
 
